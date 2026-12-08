@@ -1,9 +1,9 @@
 # Final Project Reflection
 
-**Name:** ___________________________
-**Project title:** ___________________________
-**GitHub repo URL:** ___________________________
-**Skills combined:** ___________________________ + ___________________________
+**Name:** Cici Davila
+**Project title:** Color Personality Quiz
+**GitHub repo URL:** [URL](https://github.com/cdavi167/Final-Project/tree/main)
+**Skills combined:** Twine + p5.js
 
 ---
 
