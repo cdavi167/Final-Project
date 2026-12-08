@@ -1,2 +1,2 @@
 # Final-Project
-This project
+This project is a simple personality quiz inspired heavily by the quizzes published by BuzzFeed. I used to play through those quizzes a lot when I was younger, and I wanted to try making one myself. This project combines Twine's interactive story structure and p5.js to create a quiz that looks and plays similar to one you may see on BuzzFeed. Here(set link here) is the link to the sketch, but if it doesn't work, all files are in the project folder. Enjoy!
