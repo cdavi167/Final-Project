@@ -10,7 +10,7 @@
 ## 1. What I Made
 
 *In 2–3 sentences: What is your project? What does it do, and how do you experience it?*
-
+I made a small p5.js sketch that acts similarly to a BuzzFeed quiz. You're given a small handful of questions to answer and they are used to determine what 
 ---
 
 ## 2. Skill Integration
