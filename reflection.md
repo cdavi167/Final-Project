@@ -34,7 +34,7 @@ I remember growing up, I'd see videos of people going through these kinds of "pe
 ## 5. AI Use
 
 *In 1–3 sentences: Did you use any AI tools while building or documenting this project? If so, how?*
-When making the project, no AI was used, but AI was used to help create my portfolio page however.
+When making the project, no AI was used, but Claude was used to help create my portfolio page however.
 > **Examples:**
 > - "Used Claude to help debug the p5.js portion of the sketch."
 > - "Used ChatGPT to generate placeholder text while I was testing the layout, then replaced it with my own writing."
