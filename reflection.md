@@ -2,7 +2,7 @@
 
 **Name:** Cici Davila
 **Project title:** Color Personality Quiz
-**GitHub repo URL:** [URL](https://github.com/cdavi167/Final-Project/tree/main)
+**GitHub repo URL:** [Final Project Repo](https://github.com/cdavi167/Final-Project/tree/main)
 **Skills combined:** Twine + p5.js
 
 ---
